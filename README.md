@@ -56,6 +56,7 @@ The server never talks to ChatGPT, Claude or Gemini. It reads only the export fi
    In the extension, press **Backup** — you get `AI-Chat-Vault-backup.json` in your Downloads folder. (Obsidian exports and the Google Drive backup kit ZIP work too; see [Supported exports](#supported-exports--where-data-is-read-from).)
    Downloads is scanned automatically, so you usually don't need to configure a path.
 2. **Unzip `crisp-chat-vault-mcp-1.0.0.zip`** anywhere, for example `~/ai-chat-vault-mcp/`. You get `server.mjs` inside. (Download: [Releases](https://github.com/crisp-studio-free/ai-chat-vault-mcp/releases/latest).)
+   **Claude Desktop one-click:** download `ai-chat-vault-mcp-1.0.0.mcpb` from the same [Releases](https://github.com/crisp-studio-free/ai-chat-vault-mcp/releases/latest) page and open it — Claude Desktop installs the server for you (Node.js 18+ still required).
 3. **Check what the server sees** (Node.js 18 or newer):
 
    ```sh
