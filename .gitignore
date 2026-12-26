@@ -1,0 +1,5 @@
+node_modules/
+.test-dist/
+.examples-out/
+# dist/server.mjs is the shipped bundle and stays tracked
+.DS_Store

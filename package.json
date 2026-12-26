@@ -1,0 +1,37 @@
+{
+  "name": "ai-chat-vault-mcp",
+  "version": "1.0.0",
+  "description": "Local stdio MCP server for AI Chat Vault — search and read your saved ChatGPT, Claude and Gemini conversations from Claude Desktop, Cursor, Claude Code, VS Code and any MCP client.",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "ai-chat-vault-mcp": "dist/server.mjs"
+  },
+  "files": [
+    "dist/server.mjs",
+    "README.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "CHANGELOG.md",
+    "examples"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node esbuild.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node esbuild.mjs && node esbuild.mjs --tests && node --test .test-dist/*.test.mjs",
+    "smoke": "node scripts/smoke-mcp.cjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.0"
+  }
+}

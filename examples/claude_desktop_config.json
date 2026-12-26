@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ai-chat-vault": {
+      "command": "node",
+      "args": ["/Users/you/ai-chat-vault-mcp/server.mjs"],
+      "env": {
+        "AI_CHAT_VAULT_PATH": "/Users/you/Downloads/AI-Chat-Vault-backup.json",
+        "AI_CHAT_VAULT_LICENSE_KEY": "CSMV-XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX"
+      }
+    }
+  }
+}

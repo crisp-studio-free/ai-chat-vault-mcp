@@ -1,0 +1,13 @@
+version: 1
+name: ai-chat-vault-mcp
+description: Local-first MCP server for AI Chat Vault exports — search and export your saved ChatGPT, Claude and Gemini conversations from Claude Desktop, Claude Code, Cursor, VS Code and any MCP client.
+runtime: typescript
+entry: src/server.ts
+build:
+  install: npm ci
+  command: npm run build
+startCommand:
+  type: stdio
+  command: node dist/server.mjs --no-autodiscover
+bridge:
+  mode: stdio

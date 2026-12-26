@@ -1,0 +1,38 @@
+AI Chat Vault MCP — Commercial License
+Copyright (c) 2026 Crisp Studio. All rights reserved.
+
+This software and its documentation (the "Software") are proprietary.
+They are licensed, not sold.
+
+1. Permitted use
+   You may install and use the Software on your own machines, together with
+   Claude Desktop, Claude Code, Cursor, Visual Studio Code or any other MCP
+   client, for personal or commercial work. The Free tier may be used at no
+   cost. Pro features require a license key and may be used while that
+   license is valid.
+
+2. Restrictions
+   You may not sell, sublicense, rent, redistribute or publish the Software
+   or modified copies of it, nor claim authorship of it. You may not remove
+   or bypass license checks. You may read the bundled server.mjs to verify
+   what it does.
+
+3. Your data
+   The Software only reads export files that already exist on your machine.
+   Your conversations, vault exports, and the Markdown or context packs you
+   produce belong to you and are not covered by this license. The Software
+   bundles third-party open-source libraries (the Model Context Protocol SDK
+   and Zod); their license notices remain with their authors.
+
+4. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OF THE SOFTWARE.
+
+5. Termination
+   This license ends if you breach any of its terms. On termination you must
+   stop using the Software and remove all copies.
+
+Contact: https://crisp-studio-hub.pages.dev/ · a27685608@gmail.com

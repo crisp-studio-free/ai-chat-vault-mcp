@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "ai-chat-vault": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${userHome}/ai-chat-vault-mcp/server.mjs"],
+      "env": {
+        "AI_CHAT_VAULT_PATH": "${userHome}/Downloads/AI-Chat-Vault-backup.json"
+      }
+    }
+  }
+}
